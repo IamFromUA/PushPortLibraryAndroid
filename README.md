@@ -1,5 +1,7 @@
 # PushPort Android SDK
 
+**Source version 0.2.0** adds [profile parameters](#profile-parameters-020). Published installation examples below use 0.1.1.
+
 Android push notifications with a small Kotlin API, automatic installation registration, and application locale synchronization.
 
 ```kotlin
@@ -86,3 +88,7 @@ PushPort is the project's public name. The SDK publisher and copyright holder is
 This license covers this SDK module, including its source code, tests, build scripts and documentation. Other PushPort services and sibling projects have separate terms. Third-party dependencies retain their own licenses. The [release process](docs/releasing.md) documents publisher setup and future releases.
 
 See [partner tracking links](docs/partner-integration.md) for application-side URL construction using the confirmed user ID.
+
+### Profile parameters (0.2.0)
+
+Each profile can carry up to five optional public strings, keyed by `1` through `5`. Read a slot with `profile.parameters["1"]`. A missing slot has no value. Parameters follow the selected profile, including the cached offline result.

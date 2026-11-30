@@ -74,6 +74,10 @@
 - Стандартный адрес сервера — `https://pushport.dev`; локальная сборка может задавать тестовый HTTPS endpoint.
 - Проверены сборка приложения из Maven AAR, release/R8 и получение настоящего пуша новым Firebase-проектом.
 
+## 0.2.0
+
+- Read up to five optional string parameters from the active application profile.
+
 ## 0.1.1 — 2026-09-07
 
 - Разделены публичный API, бизнес-логика, хранилище, HTTP, Firebase и Android-компоненты. Зависимости внедряются через конструкторы.
