@@ -9,7 +9,7 @@ import org.json.JSONObject
  * Public application content selected by the project owner.
  * @property id Stable identifier, including `default` for the built-in profile.
  * @property name Display name chosen in the project console.
- * @property parameters Optional public string values keyed by "1" through "5".
+ * @property parameters Optional public string values keyed by case-sensitive project-defined names.
  * @property value Public routing value interpreted by the host application.
  */
 public data class AppProfile(
@@ -35,9 +35,9 @@ internal fun JSONObject?.readAppProfile(): AppProfile {
     val fields = optJSONObject("parameters")
     val parameters =
         buildMap {
-            for (index in 1..5) {
-                val key = index.toString()
-                (fields?.opt(key) as? String)?.let { put(key, it) }
+            if (fields == null) return@buildMap
+            for (key in fields.keys()) {
+                (fields.opt(key) as? String)?.let { put(key, it) }
             }
         }
     return AppProfile(getString("id"), getString("name"), optString("value"), parameters)

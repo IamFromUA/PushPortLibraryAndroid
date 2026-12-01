@@ -213,7 +213,7 @@ class AndroidAdaptersTest {
     @Test fun `app profile uses the existing config and survives storage and old servers`() {
         MockWebServer().use { server ->
             val api = HttpInstallationApi(UrlConnectionTransport(PushPortConfig(TEST_APP_ID, server.url("/").toString(), true)))
-            val profile = AppProfile("custom", "Новая витрина", "catalog", mapOf("1" to "blue", "5" to "Привет"))
+            val profile = AppProfile("custom", "Новая витрина", "catalog", mapOf("1" to "blue", "Theme-ID_2" to "Привет"))
             val config = JSONObject().put("firebase", JSONObject.NULL).put("appProfile", profile.toJson())
             server.enqueue(MockResponse().setBody(config.toString()))
             val remote = api.settings("dev.pushport.testapp")
