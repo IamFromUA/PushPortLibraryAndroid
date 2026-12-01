@@ -1,6 +1,6 @@
 # Data collection and user identity
 
-Available starting with **Android SDK 0.0.2**. The production backend at `https://pushport.dev` supports this contract; the current Android release is **0.1.1**. Existing installations and their credentials are preserved when upgrading from 0.0.1.
+Available starting with **Android SDK 0.0.2**. The production backend at `https://pushport.dev` supports this contract; the current Android release is **0.2.0**. Existing installations and their credentials are preserved when upgrading from 0.0.1.
 
 ## Automatic data
 

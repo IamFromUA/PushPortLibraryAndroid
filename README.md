@@ -1,6 +1,6 @@
 # PushPort Android SDK
 
-**Source version 0.2.0** adds [profile parameters](#profile-parameters-020). Published installation examples below use 0.1.1.
+**Version 0.2.0** adds [named profile parameters](#profile-parameters-020).
 
 Android push notifications with a small Kotlin API, automatic installation registration, and application locale synchronization.
 
@@ -8,7 +8,7 @@ Android push notifications with a small Kotlin API, automatic installation regis
 PushPort.initWithContext(this, "PUSHPORT_APP_ID")
 ```
 
-**Android SDK 0.1.1** uses Maven coordinates `dev.pushport:android-sdk:0.1.1`. The SDK is licensed under [Apache License 2.0](LICENSE).
+**Android SDK 0.2.0** uses Maven coordinates `dev.pushport:android-sdk:0.2.0`. The SDK is licensed under [Apache License 2.0](LICENSE).
 
 SDK 0.0.5 supports static GIF images and retains big pictures up to 2000 pixels per side. The default download limit remains 5 MiB (optionally 1–20 MiB).
 
@@ -21,7 +21,7 @@ SDK 0.0.4 added separate Android thumbnails and custom status icons. See [Androi
 
    ```kotlin
    dependencies {
-       implementation("dev.pushport:android-sdk:0.1.1")
+       implementation("dev.pushport:android-sdk:0.2.0")
    }
    ```
 
