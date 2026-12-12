@@ -1,5 +1,7 @@
 # PushPort Android SDK
 
+[PushPort · Setup and first notification](https://pushport.dev/integrations/android/) · [SDK](https://pushport.dev/docs/android/)
+
 **Version 0.2.0** adds [named profile parameters](#profile-parameters-020).
 
 Android push notifications with a small Kotlin API, automatic installation registration, and application locale synchronization.
